@@ -1,1 +1,2 @@
-Welcome to the PizzaProject-JavaFx wiki!
+Tesztelési Dokumentáció ide:
+

@@ -25,6 +25,9 @@ Email: ``` tesztbela@gmail.com ```
 
 Jelszó: ``` Adminadmin1 ```
 
+### Nem található adatbázis/backend
+Amennyiben nincs elindítva a backend alkalmazás vagy az adatbázis a program felugró ablakban jelzi, hogy el kell indítani azokat.
+
 ## Pizza létrehozás:
 
 Pizza létrehozásakor meg kell adni a pizza nevét, leírását, képét és leírását.
@@ -60,7 +63,16 @@ Kép feltöltés: ``` Nem kell változtatni képet ```
 
 Ár: ``` 1250 ```
 
-## Felhasználó módosítás
+## Felhasználó módosítás:
+Felhasználó módosításkor a kijelölt felhasználóhoz tartozó összes adatot lehet változtatni (email, vezetéknév, keresztnév, jelszó, jogosultság).
+
+### Foglalt email cím:
+Amennyiben az adott email foglalt nem lehet a módosítandó felhasználó emailjét ugyanarra az értékre állítani, ilyenkor a program hibát jelez felugró ablakban.
+Használt Email: ``` tesztelek@gmail.com ```
+
+Változtatott Email: ``` tesztelek@gmail.com ```
+
+
 
 
 

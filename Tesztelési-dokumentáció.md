@@ -41,7 +41,10 @@ Kép: ``` Válasszon képet, amit fel szeretne tölteni ```
 
 Ár: ``` 1250 ```
 
-### kövi cucc
+### Sikertelen képfeltöltés:
+Amennyiben a kép feltötése sikertelen a program ezt a hibát egy felugró ablak segítségével jelzi.
+
+## Pizza Módosítás:
 
 
 

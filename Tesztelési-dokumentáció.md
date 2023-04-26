@@ -25,7 +25,24 @@ Email: ``` tesztbela@gmail.com ```
 
 Jelszó: ``` Adminadmin1 ```
 
-## Valami
+## Pizza létrehozás:
+
+Pizza létrehozásakor meg kell adni a pizza nevét, leírását, képét és leírását.
+Amennyiben valamelyik mezőt nem töltjük ki a program felugró ablakban jelzi, hogy minden mező kitöltése kötelező, továbbá a képfeltöltés is.
+
+### Használatban lévő pizza név:
+Amennyiben már használt pizza nevet szeretnénk megadni új pizza létrehozáskor a program felugró ablakban jelzi, hogy ez a pizza név már használatban van.
+ 
+Név: ``` Húsimádó ```
+
+Leírás: ``` Akármi lehet, ami leírja a pizzát ```
+
+Kép: ``` Válasszon képet, amit fel szeretne tölteni ```
+
+Ár: ``` 1250 ```
+
+### kövi cucc
+
 
 
 

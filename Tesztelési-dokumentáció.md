@@ -42,11 +42,25 @@ Kép: ``` Válasszon képet, amit fel szeretne tölteni ```
 Ár: ``` 1250 ```
 
 ### Sikertelen képfeltöltés:
-Amennyiben a kép feltötése sikertelen a program ezt a hibát egy felugró ablak segítségével jelzi.
+Amennyiben a kép feltöltése sikertelen a program ezt a hibát egy felugró ablak segítségével jelzi.
 
 ## Pizza Módosítás:
+Pizza módosításkor meg kell változtatni a pizza tulajdonságát, amit változtatni szeretne. Lehetőség van új pizza kép feltöltésre és már fent lévő kép módosítására is.
 
+### Használatban lévő pizza név:
+Amennyiben már használt pizza nevet szeretnénk megadni pizza módosításakor a program felugró ablakban jelzi, hogy ez a pizza név már használatban van.
 
+Név: ``` Húsimádó ```
+
+Leírás: ``` Akármi lehet, ami leírja a pizzát ```
+
+Kép Link: ``` Nem kell változtatni képet ```
+
+Kép feltöltés: ``` Nem kell változtatni képet ```
+
+Ár: ``` 1250 ```
+
+## Felhasználó módosítás
 
 
 
